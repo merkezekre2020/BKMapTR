@@ -1,0 +1,189 @@
+[
+  {
+    "id": "bk-istanbul-kadikoy",
+    "name": "Burger King Kadıköy",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "address": "Rıhtım Caddesi, Kadıköy, İstanbul",
+    "phone": "+90 216 000 00 01",
+    "hours": "10:00 - 23:00",
+    "latitude": 40.9906,
+    "longitude": 29.0278
+  },
+  {
+    "id": "bk-istanbul-sisli",
+    "name": "Burger King Şişli",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "address": "Abide-i Hürriyet Caddesi, Şişli, İstanbul",
+    "phone": "+90 212 000 00 02",
+    "hours": "10:00 - 00:00",
+    "latitude": 41.0607,
+    "longitude": 28.9876
+  },
+  {
+    "id": "bk-istanbul-besiktas",
+    "name": "Burger King Beşiktaş",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "address": "Akaretler, Beşiktaş, İstanbul",
+    "phone": "+90 212 000 00 03",
+    "hours": "10:00 - 23:30",
+    "latitude": 41.0422,
+    "longitude": 29.005
+  },
+  {
+    "id": "bk-istanbul-bakirkoy",
+    "name": "Burger King Bakırköy",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "address": "Carousel AVM çevresi, Bakırköy, İstanbul",
+    "phone": "+90 212 000 00 04",
+    "hours": "10:00 - 22:00",
+    "latitude": 40.9804,
+    "longitude": 28.8722
+  },
+  {
+    "id": "bk-istanbul-umraniye",
+    "name": "Burger King Ümraniye",
+    "city": "İstanbul",
+    "district": "Ümraniye",
+    "address": "Meydan AVM, Ümraniye, İstanbul",
+    "phone": "+90 216 000 00 05",
+    "hours": "10:00 - 23:00",
+    "latitude": 41.0248,
+    "longitude": 29.1007
+  },
+  {
+    "id": "bk-istanbul-atasehir",
+    "name": "Burger King Ataşehir",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "address": "Palladium AVM, Ataşehir, İstanbul",
+    "phone": "+90 216 000 00 06",
+    "hours": "10:00 - 23:00",
+    "latitude": 40.991,
+    "longitude": 29.1249
+  },
+  {
+    "id": "bk-istanbul-beylikduzu",
+    "name": "Burger King Beylikdüzü",
+    "city": "İstanbul",
+    "district": "Beylikdüzü",
+    "address": "E-5 Yakını, Beylikdüzü, İstanbul",
+    "phone": "+90 212 000 00 07",
+    "hours": "10:00 - 23:00",
+    "latitude": 41.0034,
+    "longitude": 28.6491
+  },
+  {
+    "id": "bk-istanbul-kartal",
+    "name": "Burger King Kartal",
+    "city": "İstanbul",
+    "district": "Kartal",
+    "address": "İstMarina çevresi, Kartal, İstanbul",
+    "phone": "+90 216 000 00 08",
+    "hours": "10:00 - 23:30",
+    "latitude": 40.8936,
+    "longitude": 29.1894
+  },
+  {
+    "id": "bk-ankara-kizilay",
+    "name": "Burger King Kızılay",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Kızılay Meydanı, Çankaya, Ankara",
+    "phone": "+90 312 000 00 09",
+    "hours": "10:00 - 23:00",
+    "latitude": 39.9208,
+    "longitude": 32.8541
+  },
+  {
+    "id": "bk-ankara-eryaman",
+    "name": "Burger King Eryaman",
+    "city": "Ankara",
+    "district": "Etimesgut",
+    "address": "Eryaman, Etimesgut, Ankara",
+    "phone": "+90 312 000 00 10",
+    "hours": "10:00 - 22:30",
+    "latitude": 39.9674,
+    "longitude": 32.6284
+  },
+  {
+    "id": "bk-izmir-bornova",
+    "name": "Burger King Bornova",
+    "city": "İzmir",
+    "district": "Bornova",
+    "address": "Forum Bornova, Bornova, İzmir",
+    "phone": "+90 232 000 00 11",
+    "hours": "10:00 - 23:00",
+    "latitude": 38.4662,
+    "longitude": 27.2161
+  },
+  {
+    "id": "bk-izmir-konak",
+    "name": "Burger King Konak",
+    "city": "İzmir",
+    "district": "Konak",
+    "address": "Mithatpaşa Caddesi, Konak, İzmir",
+    "phone": "+90 232 000 00 12",
+    "hours": "10:00 - 23:00",
+    "latitude": 38.4189,
+    "longitude": 27.1287
+  },
+  {
+    "id": "bk-bursa-osk",
+    "name": "Burger King Kent Meydanı",
+    "city": "Bursa",
+    "district": "Osmangazi",
+    "address": "Kent Meydanı AVM, Osmangazi, Bursa",
+    "phone": "+90 224 000 00 13",
+    "hours": "10:00 - 23:00",
+    "latitude": 40.1951,
+    "longitude": 29.061
+  },
+  {
+    "id": "bk-antalya-muratpasa",
+    "name": "Burger King Muratpaşa",
+    "city": "Antalya",
+    "district": "Muratpaşa",
+    "address": "MarkAntalya, Muratpaşa, Antalya",
+    "phone": "+90 242 000 00 14",
+    "hours": "10:00 - 00:00",
+    "latitude": 36.8986,
+    "longitude": 30.7043
+  },
+  {
+    "id": "bk-adana-seyhan",
+    "name": "Burger King Seyhan",
+    "city": "Adana",
+    "district": "Seyhan",
+    "address": "Optimum Outlet, Seyhan, Adana",
+    "phone": "+90 322 000 00 15",
+    "hours": "10:00 - 23:30",
+    "latitude": 37.0055,
+    "longitude": 35.3213
+  },
+  {
+    "id": "bk-gaziantep-sahinbey",
+    "name": "Burger King Şahinbey",
+    "city": "Gaziantep",
+    "district": "Şahinbey",
+    "address": "Sanko Park AVM, Şahinbey, Gaziantep",
+    "phone": "+90 342 000 00 16",
+    "hours": "10:00 - 23:00",
+    "latitude": 37.0662,
+    "longitude": 37.3822
+  },
+  {
+    "id": "bk-samsun-atakum",
+    "name": "Burger King Atakum",
+    "city": "Samsun",
+    "district": "Atakum",
+    "address": "Piazza AVM, Atakum, Samsun",
+    "phone": "+90 362 000 00 17",
+    "hours": "10:00 - 23:00",
+    "latitude": 41.2928,
+    "longitude": 36.3313
+  }
+]
